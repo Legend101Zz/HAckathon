@@ -10,3 +10,7 @@ Working notes for HAckathon.
 ### 2022-03-05
 - Guard the write path so the ordering holds across runs.
 - Refactor the log line so a truncated input is rejected rather than silently accepted.
+
+### 2022-03-06
+- Rewrite the null check so the old behaviour stays reachable behind the same flag.
+- Validate the environment variable so the same input no longer produces two different results.
