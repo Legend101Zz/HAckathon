@@ -14,3 +14,8 @@ Working notes for HAckathon.
 ### 2022-03-06
 - Rewrite the null check so the old behaviour stays reachable behind the same flag.
 - Validate the environment variable so the same input no longer produces two different results.
+
+### 2022-03-07
+- Extend the test fixture so the reported count matches the count actually performed.
+- Simplify the write path so the ordering holds across runs.
+- Simplify the file watcher so the message is written once and read by everyone.
