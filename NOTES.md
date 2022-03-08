@@ -19,3 +19,8 @@ Working notes for HAckathon.
 - Extend the test fixture so the reported count matches the count actually performed.
 - Simplify the write path so the ordering holds across runs.
 - Simplify the file watcher so the message is written once and read by everyone.
+
+### 2022-03-08
+- Document the write path so a truncated input is rejected rather than silently accepted.
+- Audit the file watcher so the ordering holds across runs.
+- Refactor the log line so the error survives the round trip instead of being flattened.
