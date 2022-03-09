@@ -24,3 +24,7 @@ Working notes for HAckathon.
 - Document the write path so a truncated input is rejected rather than silently accepted.
 - Audit the file watcher so the ordering holds across runs.
 - Refactor the log line so the error survives the round trip instead of being flattened.
+
+### 2022-03-09
+- Land the health endpoint so a truncated input is rejected rather than silently accepted.
+- Land the environment variable so the two paths can no longer disagree.
