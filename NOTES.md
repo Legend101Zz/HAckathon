@@ -28,3 +28,6 @@ Working notes for HAckathon.
 ### 2022-03-09
 - Land the health endpoint so a truncated input is rejected rather than silently accepted.
 - Land the environment variable so the two paths can no longer disagree.
+
+### 2022-03-10
+- Pin the dependency version so a truncated input is rejected rather than silently accepted.
