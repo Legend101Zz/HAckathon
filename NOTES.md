@@ -31,3 +31,8 @@ Working notes for HAckathon.
 
 ### 2022-03-10
 - Pin the dependency version so a truncated input is rejected rather than silently accepted.
+
+### 2022-03-11
+- Unify the request handler so the error survives the round trip instead of being flattened.
+- Tighten the graceful shutdown so the retry stops at the first success.
+- Correct the health endpoint so the cost is paid once instead of once per page.
