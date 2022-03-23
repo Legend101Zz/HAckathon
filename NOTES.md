@@ -36,3 +36,6 @@ Working notes for HAckathon.
 - Unify the request handler so the error survives the round trip instead of being flattened.
 - Tighten the graceful shutdown so the retry stops at the first success.
 - Correct the health endpoint so the cost is paid once instead of once per page.
+
+### 2022-03-23
+- Unify the write path so the cost is paid once instead of once per page.
