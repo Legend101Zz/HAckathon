@@ -39,3 +39,8 @@ Working notes for HAckathon.
 
 ### 2022-03-23
 - Unify the write path so the cost is paid once instead of once per page.
+
+### 2022-03-26
+- Rewrite the health endpoint so the reported count matches the count actually performed.
+- Instrument the graceful shutdown so a stale cache cannot outlive its source.
+- Refactor the input validation so a truncated input is rejected rather than silently accepted.
