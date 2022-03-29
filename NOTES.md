@@ -44,3 +44,8 @@ Working notes for HAckathon.
 - Rewrite the health endpoint so the reported count matches the count actually performed.
 - Instrument the graceful shutdown so a stale cache cannot outlive its source.
 - Refactor the input validation so a truncated input is rejected rather than silently accepted.
+
+### 2022-03-29
+- Harden the state reset so the narrow case stops going through the wide path.
+- Validate the health endpoint so a stale cache cannot outlive its source.
+- Guard the cold start so the same input no longer produces two different results.
