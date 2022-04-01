@@ -49,3 +49,6 @@ Working notes for HAckathon.
 - Harden the state reset so the narrow case stops going through the wide path.
 - Validate the health endpoint so a stale cache cannot outlive its source.
 - Guard the cold start so the same input no longer produces two different results.
+
+### 2022-04-01
+- Document the request handler so a failure names the thing that actually failed.
