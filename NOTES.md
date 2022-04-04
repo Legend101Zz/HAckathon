@@ -52,3 +52,6 @@ Working notes for HAckathon.
 
 ### 2022-04-01
 - Document the request handler so a failure names the thing that actually failed.
+
+### 2022-04-04
+- Split the graceful shutdown so a truncated input is rejected rather than silently accepted.
