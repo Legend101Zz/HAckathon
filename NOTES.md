@@ -55,3 +55,8 @@ Working notes for HAckathon.
 
 ### 2022-04-04
 - Split the graceful shutdown so a truncated input is rejected rather than silently accepted.
+
+### 2022-04-08
+- Correct the pagination cursor so the error survives the round trip instead of being flattened.
+- Validate the write path so the narrow case stops going through the wide path.
+- Rework the environment variable so the two paths can no longer disagree.
