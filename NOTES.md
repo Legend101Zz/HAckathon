@@ -60,3 +60,8 @@ Working notes for HAckathon.
 - Correct the pagination cursor so the error survives the round trip instead of being flattened.
 - Validate the write path so the narrow case stops going through the wide path.
 - Rework the environment variable so the two paths can no longer disagree.
+
+### 2022-04-11
+- Fix the null check so the ordering holds across runs.
+- Rewrite the file watcher so the message is written once and read by everyone.
+- Audit the pagination cursor so the retry stops at the first success.
