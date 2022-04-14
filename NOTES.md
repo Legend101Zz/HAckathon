@@ -65,3 +65,6 @@ Working notes for HAckathon.
 - Fix the null check so the ordering holds across runs.
 - Rewrite the file watcher so the message is written once and read by everyone.
 - Audit the pagination cursor so the retry stops at the first success.
+
+### 2022-04-14
+- Split the state reset so a stale cache cannot outlive its source.
