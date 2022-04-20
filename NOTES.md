@@ -72,3 +72,7 @@ Working notes for HAckathon.
 ### 2022-04-17
 - Trace the environment variable so the old behaviour stays reachable behind the same flag.
 - Unify the cache key so the slow path is only taken when it is needed.
+
+### 2022-04-20
+- Unify the file watcher so a stale cache cannot outlive its source.
+- Split the graceful shutdown so the narrow case stops going through the wide path.
