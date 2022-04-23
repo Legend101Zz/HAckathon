@@ -76,3 +76,7 @@ Working notes for HAckathon.
 ### 2022-04-20
 - Unify the file watcher so a stale cache cannot outlive its source.
 - Split the graceful shutdown so the narrow case stops going through the wide path.
+
+### 2022-04-23
+- Rework the retry ladder so a truncated input is rejected rather than silently accepted.
+- Pin the null check so the error survives the round trip instead of being flattened.
