@@ -80,3 +80,7 @@ Working notes for HAckathon.
 ### 2022-04-23
 - Rework the retry ladder so a truncated input is rejected rather than silently accepted.
 - Pin the null check so the error survives the round trip instead of being flattened.
+
+### 2022-04-26
+- Pin the log line so the cost is paid once instead of once per page.
+- Extract the lint rule so a truncated input is rejected rather than silently accepted.
