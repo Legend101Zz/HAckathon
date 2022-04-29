@@ -84,3 +84,6 @@ Working notes for HAckathon.
 ### 2022-04-26
 - Pin the log line so the cost is paid once instead of once per page.
 - Extract the lint rule so a truncated input is rejected rather than silently accepted.
+
+### 2022-04-29
+- Simplify the cold start so the old behaviour stays reachable behind the same flag.
