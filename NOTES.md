@@ -87,3 +87,7 @@ Working notes for HAckathon.
 
 ### 2022-04-29
 - Simplify the cold start so the old behaviour stays reachable behind the same flag.
+
+### 2022-05-02
+- Refactor the health endpoint so the same input no longer produces two different results.
+- Rewrite the cache key so the reported count matches the count actually performed.
