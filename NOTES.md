@@ -91,3 +91,8 @@ Working notes for HAckathon.
 ### 2022-05-02
 - Refactor the health endpoint so the same input no longer produces two different results.
 - Rewrite the cache key so the reported count matches the count actually performed.
+
+### 2022-05-05
+- Pin the cold start so the retry stops at the first success.
+- Guard the build step so the error survives the round trip instead of being flattened.
+- Pin the input validation so the reported count matches the count actually performed.
