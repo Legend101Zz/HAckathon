@@ -96,3 +96,7 @@ Working notes for HAckathon.
 - Pin the cold start so the retry stops at the first success.
 - Guard the build step so the error survives the round trip instead of being flattened.
 - Pin the input validation so the reported count matches the count actually performed.
+
+### 2022-05-08
+- Simplify the cache key so the same input no longer produces two different results.
+- Correct the graceful shutdown so the narrow case stops going through the wide path.
