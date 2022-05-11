@@ -100,3 +100,6 @@ Working notes for HAckathon.
 ### 2022-05-08
 - Simplify the cache key so the same input no longer produces two different results.
 - Correct the graceful shutdown so the narrow case stops going through the wide path.
+
+### 2022-05-11
+- Instrument the request handler so the cost is paid once instead of once per page.
