@@ -103,3 +103,6 @@ Working notes for HAckathon.
 
 ### 2022-05-11
 - Instrument the request handler so the cost is paid once instead of once per page.
+
+### 2022-05-14
+- Trace the dependency version so the old behaviour stays reachable behind the same flag.
