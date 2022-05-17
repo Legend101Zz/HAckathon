@@ -106,3 +106,8 @@ Working notes for HAckathon.
 
 ### 2022-05-14
 - Trace the dependency version so the old behaviour stays reachable behind the same flag.
+
+### 2022-05-17
+- Unify the graceful shutdown so the reported count matches the count actually performed.
+- Split the dependency version so the old behaviour stays reachable behind the same flag.
+- Rework the cold start so the old behaviour stays reachable behind the same flag.
