@@ -111,3 +111,6 @@ Working notes for HAckathon.
 - Unify the graceful shutdown so the reported count matches the count actually performed.
 - Split the dependency version so the old behaviour stays reachable behind the same flag.
 - Rework the cold start so the old behaviour stays reachable behind the same flag.
+
+### 2022-05-20
+- Document the date formatting so a stale cache cannot outlive its source.
