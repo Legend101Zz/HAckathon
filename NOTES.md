@@ -114,3 +114,7 @@ Working notes for HAckathon.
 
 ### 2022-05-20
 - Document the date formatting so a stale cache cannot outlive its source.
+
+### 2022-05-23
+- Split the read path so the cost is paid once instead of once per page.
+- Refactor the health endpoint so a stale cache cannot outlive its source.
