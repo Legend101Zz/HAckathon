@@ -118,3 +118,7 @@ Working notes for HAckathon.
 ### 2022-05-23
 - Split the read path so the cost is paid once instead of once per page.
 - Refactor the health endpoint so a stale cache cannot outlive its source.
+
+### 2022-05-26
+- Hoist the log line so a failure names the thing that actually failed.
+- Correct the write path so a truncated input is rejected rather than silently accepted.
