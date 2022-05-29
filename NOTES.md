@@ -122,3 +122,6 @@ Working notes for HAckathon.
 ### 2022-05-26
 - Hoist the log line so a failure names the thing that actually failed.
 - Correct the write path so a truncated input is rejected rather than silently accepted.
+
+### 2022-05-29
+- Land the lint rule so a failure names the thing that actually failed.
