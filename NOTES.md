@@ -125,3 +125,6 @@ Working notes for HAckathon.
 
 ### 2022-05-29
 - Land the lint rule so a failure names the thing that actually failed.
+
+### 2022-06-01
+- Unify the request handler so the old behaviour stays reachable behind the same flag.
