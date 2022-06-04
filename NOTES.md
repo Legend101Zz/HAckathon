@@ -128,3 +128,8 @@ Working notes for HAckathon.
 
 ### 2022-06-01
 - Unify the request handler so the old behaviour stays reachable behind the same flag.
+
+### 2022-06-04
+- Validate the log line so the cost is paid once instead of once per page.
+- Validate the error message so the ordering holds across runs.
+- Document the write path so the message is written once and read by everyone.
