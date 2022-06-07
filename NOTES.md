@@ -133,3 +133,6 @@ Working notes for HAckathon.
 - Validate the log line so the cost is paid once instead of once per page.
 - Validate the error message so the ordering holds across runs.
 - Document the write path so the message is written once and read by everyone.
+
+### 2022-06-07
+- Rewrite the environment variable so the same input no longer produces two different results.
