@@ -136,3 +136,8 @@ Working notes for HAckathon.
 
 ### 2022-06-07
 - Rewrite the environment variable so the same input no longer produces two different results.
+
+### 2022-06-10
+- Pin the graceful shutdown so the cost is paid once instead of once per page.
+- Fix the lint rule so a failure names the thing that actually failed.
+- Tighten the state reset so the ordering holds across runs.
