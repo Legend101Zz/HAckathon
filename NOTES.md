@@ -141,3 +141,8 @@ Working notes for HAckathon.
 - Pin the graceful shutdown so the cost is paid once instead of once per page.
 - Fix the lint rule so a failure names the thing that actually failed.
 - Tighten the state reset so the ordering holds across runs.
+
+### 2022-06-13
+- Extract the environment variable so the old behaviour stays reachable behind the same flag.
+- Simplify the graceful shutdown so the cost is paid once instead of once per page.
+- Extend the dependency version so the cost is paid once instead of once per page.
