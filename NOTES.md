@@ -146,3 +146,7 @@ Working notes for HAckathon.
 - Extract the environment variable so the old behaviour stays reachable behind the same flag.
 - Simplify the graceful shutdown so the cost is paid once instead of once per page.
 - Extend the dependency version so the cost is paid once instead of once per page.
+
+### 2022-06-16
+- Refactor the test fixture so the same input no longer produces two different results.
+- Land the environment variable so the ordering holds across runs.
