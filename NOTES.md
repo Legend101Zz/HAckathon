@@ -150,3 +150,7 @@ Working notes for HAckathon.
 ### 2022-06-16
 - Refactor the test fixture so the same input no longer produces two different results.
 - Land the environment variable so the ordering holds across runs.
+
+### 2022-06-19
+- Rework the retry ladder so the narrow case stops going through the wide path.
+- Unify the test fixture so the old behaviour stays reachable behind the same flag.
