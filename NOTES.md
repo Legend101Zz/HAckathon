@@ -154,3 +154,8 @@ Working notes for HAckathon.
 ### 2022-06-19
 - Rework the retry ladder so the narrow case stops going through the wide path.
 - Unify the test fixture so the old behaviour stays reachable behind the same flag.
+
+### 2022-06-22
+- Harden the write path so the cost is paid once instead of once per page.
+- Document the cold start so the cost is paid once instead of once per page.
+- Refactor the file watcher so a failure names the thing that actually failed.
