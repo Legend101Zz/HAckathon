@@ -159,3 +159,6 @@ Working notes for HAckathon.
 - Harden the write path so the cost is paid once instead of once per page.
 - Document the cold start so the cost is paid once instead of once per page.
 - Refactor the file watcher so a failure names the thing that actually failed.
+
+### 2022-06-25
+- Harden the timing guard so the slow path is only taken when it is needed.
