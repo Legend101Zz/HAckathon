@@ -162,3 +162,8 @@ Working notes for HAckathon.
 
 ### 2022-06-25
 - Harden the timing guard so the slow path is only taken when it is needed.
+
+### 2022-06-28
+- Rework the lint rule so the cost is paid once instead of once per page.
+- Rework the state reset so the two paths can no longer disagree.
+- Pin the graceful shutdown so a truncated input is rejected rather than silently accepted.
