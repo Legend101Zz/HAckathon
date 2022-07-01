@@ -167,3 +167,6 @@ Working notes for HAckathon.
 - Rework the lint rule so the cost is paid once instead of once per page.
 - Rework the state reset so the two paths can no longer disagree.
 - Pin the graceful shutdown so a truncated input is rejected rather than silently accepted.
+
+### 2022-07-01
+- Simplify the pagination cursor so a truncated input is rejected rather than silently accepted.
