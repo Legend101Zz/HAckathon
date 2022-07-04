@@ -170,3 +170,8 @@ Working notes for HAckathon.
 
 ### 2022-07-01
 - Simplify the pagination cursor so a truncated input is rejected rather than silently accepted.
+
+### 2022-07-04
+- Guard the log line so the old behaviour stays reachable behind the same flag.
+- Simplify the test fixture so the slow path is only taken when it is needed.
+- Extract the date formatting so the reported count matches the count actually performed.
