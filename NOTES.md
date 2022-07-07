@@ -175,3 +175,6 @@ Working notes for HAckathon.
 - Guard the log line so the old behaviour stays reachable behind the same flag.
 - Simplify the test fixture so the slow path is only taken when it is needed.
 - Extract the date formatting so the reported count matches the count actually performed.
+
+### 2022-07-07
+- Rework the date formatting so the slow path is only taken when it is needed.
