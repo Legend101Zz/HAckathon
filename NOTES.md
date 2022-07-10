@@ -178,3 +178,6 @@ Working notes for HAckathon.
 
 ### 2022-07-07
 - Rework the date formatting so the slow path is only taken when it is needed.
+
+### 2022-07-10
+- Extend the pagination cursor so a failure names the thing that actually failed.
