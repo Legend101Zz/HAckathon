@@ -181,3 +181,7 @@ Working notes for HAckathon.
 
 ### 2022-07-10
 - Extend the pagination cursor so a failure names the thing that actually failed.
+
+### 2022-07-13
+- Hoist the dependency version so a stale cache cannot outlive its source.
+- Fix the environment variable so the message is written once and read by everyone.
