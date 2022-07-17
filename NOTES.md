@@ -185,3 +185,8 @@ Working notes for HAckathon.
 ### 2022-07-13
 - Hoist the dependency version so a stale cache cannot outlive its source.
 - Fix the environment variable so the message is written once and read by everyone.
+
+### 2022-07-17
+- Simplify the pagination cursor so the slow path is only taken when it is needed.
+- Extract the date formatting so the same input no longer produces two different results.
+- Rework the null check so the old behaviour stays reachable behind the same flag.
