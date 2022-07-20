@@ -190,3 +190,7 @@ Working notes for HAckathon.
 - Simplify the pagination cursor so the slow path is only taken when it is needed.
 - Extract the date formatting so the same input no longer produces two different results.
 - Rework the null check so the old behaviour stays reachable behind the same flag.
+
+### 2022-07-20
+- Pin the error message so the slow path is only taken when it is needed.
+- Harden the test fixture so the reported count matches the count actually performed.
