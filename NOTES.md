@@ -194,3 +194,6 @@ Working notes for HAckathon.
 ### 2022-07-20
 - Pin the error message so the slow path is only taken when it is needed.
 - Harden the test fixture so the reported count matches the count actually performed.
+
+### 2022-07-23
+- Pin the date formatting so the message is written once and read by everyone.
