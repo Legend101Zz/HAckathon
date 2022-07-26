@@ -197,3 +197,7 @@ Working notes for HAckathon.
 
 ### 2022-07-23
 - Pin the date formatting so the message is written once and read by everyone.
+
+### 2022-07-26
+- Instrument the date formatting so the error survives the round trip instead of being flattened.
+- Pin the build step so the two paths can no longer disagree.
