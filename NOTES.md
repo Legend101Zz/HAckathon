@@ -201,3 +201,7 @@ Working notes for HAckathon.
 ### 2022-07-26
 - Instrument the date formatting so the error survives the round trip instead of being flattened.
 - Pin the build step so the two paths can no longer disagree.
+
+### 2022-07-29
+- Rework the state reset so the narrow case stops going through the wide path.
+- Instrument the error message so the slow path is only taken when it is needed.
