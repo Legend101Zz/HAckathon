@@ -205,3 +205,8 @@ Working notes for HAckathon.
 ### 2022-07-29
 - Rework the state reset so the narrow case stops going through the wide path.
 - Instrument the error message so the slow path is only taken when it is needed.
+
+### 2022-08-02
+- Trace the test fixture so the ordering holds across runs.
+- Refactor the environment variable so the slow path is only taken when it is needed.
+- Validate the build step so the retry stops at the first success.
