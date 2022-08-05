@@ -210,3 +210,6 @@ Working notes for HAckathon.
 - Trace the test fixture so the ordering holds across runs.
 - Refactor the environment variable so the slow path is only taken when it is needed.
 - Validate the build step so the retry stops at the first success.
+
+### 2022-08-05
+- Unify the null check so the two paths can no longer disagree.
